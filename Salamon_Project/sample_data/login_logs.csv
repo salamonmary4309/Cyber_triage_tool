@@ -1,0 +1,4 @@
+timestamp,username,source_ip,status,host
+2026-12-03T09:41:12Z,jsmith,192.168.1.42,failed,WKSTN-042
+2026-12-03T09:41:18Z,jsmith,192.168.1.42,failed,WKSTN-042
+2026-12-03T09:42:02Z,administrator,192.168.1.42,success,WKSTN-042
